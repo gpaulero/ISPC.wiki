@@ -1,7 +1,6 @@
+## Análisis y Diseño del Proyecto
 ## El Gestor de Tareas Personales es una aplicación diseñada para ayudar a los usuarios a organizar y gestionar sus tareas diarias de manera eficiente. Los usuarios podrán crear, editar y eliminar tareas, así como asignarles prioridades y fechas de vencimiento. La aplicación también permitirá la categorización de tareas y ofrecerá recordatorios para garantizar que los usuarios no olviden sus compromisos.
 
-
-## Análisis y Diseño del Proyecto
 
 Pseudocódigo del Menú Principal:
 
