@@ -1,5 +1,3 @@
-Desarrollo de las consignas correspondientes a la evidencia 2 de Etica y Deontología Profesional
-
 Datos de la Empresa
 
 Empresa: EmpremData
