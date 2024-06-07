@@ -1,9 +1,54 @@
-Datos de la Empresa
+# Datos de la Empresa
 
-Empresa: EmpremData
+## Empresa: EmpremData
 
-Socios: Gonzalo Paulero
+## Socios: Gonzalo Paulero
 
+# Evidencia 3
+
+# 1. Para que un programa sea registrado en el Registro Nacional de Software en Argentina, se deben seguir estos pasos:
+
+Documentación necesaria:
+
+* Presentar una solicitud formal.
+* Proveer una descripción detallada del software.
+* Adjuntar la documentación que acredite la titularidad del software (certificados de derechos de autor).
+* Presentar el código fuente: En algunos casos, puede ser necesario presentar el código fuente para demostrar la originalidad del software.
+* Pagar las tasas correspondientes: Abonar los aranceles establecidos para el registro.
+* Esperar la resolución: Una vez presentada la solicitud, se debe esperar la evaluación y aprobación por parte del organismo correspondiente.
+
+# 2. Protección del software por la Ley de Propiedad Intelectual
+Si el código es replicado sin autorización, la Ley 11.723 protege de la siguiente manera:
+
+* Derecho de exclusividad: El titular tiene el derecho exclusivo de utilizar y explotar el software, incluyendo su reproducción y distribución.
+* Acciones legales: El titular puede iniciar acciones legales contra quien haya replicado el software sin autorización, incluyendo demandas por daños y perjuicios.
+* Medidas cautelares: Puede solicitar medidas cautelares para detener la infracción mientras se resuelve el litigio.
+
+# 3. Reutilización del código para fines personales a nivel internacional
+Si un integrante del grupo reutiliza el código para fines personales a nivel internacional, el instrumento legal que respalda a la empresa es el Convenio Internacional sobre Cibercriminalidad (Convenio de Budapest). Este tratado facilita la cooperación entre países para investigar y perseguir delitos informáticos. Si el código es reutilizado sin permiso fuera de Argentina, la empresa puede invocar este convenio para solicitar cooperación internacional en la investigación y persecución del infractor. Los países adheridos al convenio deben colaborar en la recopilación de pruebas y la extradición de los responsables.
+
+
+# 4. Adulteración de datos de la base de datos a nivel internacional
+En caso de adulteración de datos de manera externa e internacional, la empresa puede ampararse en el Convenio Internacional sobre Cibercriminalidad (Convenio de Budapest), que proporciona un marco legal para la cooperación internacional en la investigación de delitos cibernéticos.
+
+# 5. Implementación de seguridad según la Ley de Protección de Datos Personales
+Según la Ley 25.326 de Protección de Datos Personales, se deben seguir estos pasos para implementar la seguridad de los datos:
+
+* Establecer políticas de privacidad: Desarrollar y comunicar políticas claras sobre el manejo y protección de datos personales.
+* Medidas técnicas y organizativas: Implementar medidas de seguridad adecuadas para proteger los datos personales contra acceso no autorizado, pérdida o destrucción.
+* Consentimiento informado: Obtener el consentimiento informado de los titulares de los datos para su tratamiento.
+* Registro de bases de datos: Registrar las bases de datos en el Registro Nacional de Bases de Datos.
+* Acceso y rectificación: Permitir a los titulares de los datos acceder a sus datos y solicitar su rectificación o eliminación.
+
+# 6. Denuncia por divulgación de datos personales
+Si un usuario denuncia a la empresa por divulgación de sus datos personales, puede recurrir a la Ley 25.326 de Protección de Datos Personales. Para respaldarse jurídicamente, la empresa debe demostrar que:
+
+* Cumplió con la ley: Ha seguido las normativas establecidas por la ley en cuanto a obtención, tratamiento y protección de datos personales.
+* Consentimiento: Obtuvo el consentimiento informado del usuario para el uso de sus datos.
+* Medidas de seguridad: Implementó medidas de seguridad adecuadas para proteger los datos personales.
+* Auditorías y registros: Mantiene registros de las actividades de tratamiento de datos y realiza auditorías periódicas para garantizar el cumplimiento.
+
+# Evidencia 2
 
 # Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la Profesión.
 
